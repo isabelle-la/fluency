@@ -314,7 +314,7 @@ console.log("5" == 5);
 //comparacao forte
 console.log("5" === 5);
 //converter string em numero - casting
-//console.log(number("5") == 5); - nao funcionou
+//console.log(Number("5") == 5); 
 
 //e &&
 if(temDesconto && freteGratis) {
